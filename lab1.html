@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab 1 – Introduction to HTML</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <div class="container text-center py-5">
+    <h1 class="fw-bold text-info">Lab 01 – Introduction to HTML</h1>
+    <p class="mb-1 fs-5">Muhammad Muzamil Qamar</p>
+    <p class="text-secondary">FA23-BCS-287 | BS Computer Science</p>
+    <a href="index.html" class="btn btn-info text-white mt-2">⬅ Back to Home</a>
+  </div>
+
+  <!-- Theory -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Objective / Theory</h4>
+        <p>
+          The objective of this lab is to understand the basic structure and syntax of HTML.
+          Students will learn how to create a simple webpage using basic HTML tags such as
+          headings, paragraphs, lists, links, and images.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 1 – Create a Simple HTML Page</h4>
+        <p>Create a basic HTML page that displays your name, roll number, and a short introduction.</p>
+        <h6 class="mt-4 text-secondary">Code:</h6>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;My First Web Page&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Muhammad Muzamil Qamar&lt;/h1&gt;
+  &lt;p&gt;Roll No: FA23-BCS-287&lt;/p&gt;
+  &lt;p&gt;This is my first HTML webpage created for Lab 1.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab1_task1_output.jpg" alt="Lab 1 Task 1 Output" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 2 – Using Headings and Paragraphs</h4>
+        <p>Demonstrate the use of different heading levels and paragraphs.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Headings Example&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;This is Heading 1&lt;/h1&gt;
+  &lt;h2&gt;This is Heading 2&lt;/h2&gt;
+  &lt;h3&gt;This is Heading 3&lt;/h3&gt;
+  &lt;p&gt;This paragraph explains the usage of different heading tags in HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab1_task2_output.jpg" alt="Lab 1 Task 2 Output" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 3 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 3 – Working with Lists and Links</h4>
+        <p>Create a simple webpage that includes an ordered list, unordered list, and hyperlinks.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;title&gt;Lists and Links&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h2&gt;My Favorite Websites&lt;/h2&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="https://www.google.com"&gt;Google&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://www.github.com"&gt;GitHub&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="https://www.wikipedia.org"&gt;Wikipedia&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab1_task3_output.jpg" alt="Lab 1 Task 3 Output" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 1 – Add an Image and Caption</h4>
+        <p>Create a webpage that displays an image with a caption below it using the <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code> tags.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;Image Example&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;h2&gt;My Favorite Place&lt;/h2&gt;
+&lt;figure&gt;
+  &lt;img src="images/favorite_place.jpg" alt="My Favorite Place" width="400"&gt;
+  &lt;figcaption&gt;Figure 1: A view of my favorite place.&lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab1_activity1_output.jpg" alt="Lab 1 Activity 1 Output" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 2 – Create a Simple Bio Page</h4>
+        <p>Design a basic biography webpage using headings, paragraphs, lists, and an image of yourself.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;title&gt;My Bio&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;About Me&lt;/h1&gt;
+&lt;img src="images/my_photo.jpg" alt="My Photo" width="200"&gt;
+&lt;p&gt;Hello! My name is Muhammad Muzamil Qamar. I am a BSCS student at FAST.&lt;/p&gt;
+&lt;h3&gt;My Interests&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Web Development&lt;/li&gt;
+  &lt;li&gt;Graphic Design&lt;/li&gt;
+  &lt;li&gt;Gaming&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab1_activity2_output.jpg" alt="Lab 1 Activity 2 Output" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 text-secondary">
+    © 2025 Muhammad Muzamil Qamar
+  </footer>
+
+</body>
+</html>

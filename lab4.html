@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab 4 – CSS Basics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <div class="container text-center py-5">
+    <h1 class="fw-bold text-info">Lab 04 – CSS Basics</h1>
+    <p class="mb-1 fs-5">Muhammad Muzamil Qamar</p>
+    <p class="text-secondary">FA23-BCS-287 | BS Computer Science</p>
+    <a href="index.html" class="btn btn-info text-white mt-2">⬅ Back to Home</a>
+  </div>
+
+  <!-- Theory -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Objective / Theory</h4>
+        <p>
+          This lab introduces CSS – Cascading Style Sheets. You will learn how to style HTML elements
+          using inline, internal, and external CSS to enhance webpage presentation, colors, typography,
+          borders, and layouts.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 1 – Applying Borders, Colors and Padding</h4>
+        <p>Apply CSS styles to paragraphs, including background colors, padding, and borders.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;style&gt;
+p {
+  border: 2px solid blue;
+  background-color: lightyellow;
+  padding: 20px;
+  color: navy;
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h2&gt;CSS Styling Example&lt;/h2&gt;
+&lt;p&gt;This is a styled paragraph with border, padding, and color.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <h6 class="mt-4 text-secondary">Output:</h6>
+        <img src="images/lab4_task1_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 4 Task 1 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 2 – Using External CSS File</h4>
+        <p>Create an external stylesheet to define colors, margins, and text styles for an HTML page.</p>
+        <pre><code>/* style.css */
+body { background-color: lightblue; }
+h1 { color: navy; font-family: Verdana; }
+p { font-size: 16px; color: darkslategray; }
+</code></pre>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;Welcome to CSS&lt;/h1&gt;
+&lt;p&gt;This is styled using external CSS.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab4_task2_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 4 Task 2 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 1 – Working with CSS Classes and IDs</h4>
+        <p>
+          Create two paragraphs styled using a <code>class</code> and an <code>id</code>. Use different colors and borders.
+        </p>
+        <pre><code>&lt;style&gt;
+.paraClass { color: green; border: 2px dashed black; padding: 10px; }
+#special { color: red; background-color: yellow; }
+&lt;/style&gt;
+&lt;p class="paraClass"&gt;This paragraph uses a CSS class.&lt;/p&gt;
+&lt;p id="special"&gt;This paragraph uses a unique ID style.&lt;/p&gt;
+</code></pre>
+        <img src="images/lab4_activity1_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 4 Activity 1 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 2 – Hover Effects and Text Styling</h4>
+        <p>
+          Design text with hover effects using the <code>:hover</code> pseudo-class to change colors when a user moves the mouse.
+        </p>
+        <pre><code>&lt;style&gt;
+a { color: blue; text-decoration: none; }
+a:hover { color: red; text-decoration: underline; }
+&lt;/style&gt;
+&lt;a href="#"&gt;Hover over this link&lt;/a&gt;
+</code></pre>
+        <img src="images/lab4_activity2_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 4 Activity 2 Output">
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-4 text-secondary">
+    © 2025 Muhammad Muzamil Qamar 
+  </footer>
+</body>
+</html>

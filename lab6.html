@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lab 6 – JavaScript Basics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- Header -->
+  <div class="container text-center py-5">
+    <h1 class="fw-bold text-info">Lab 06 – JavaScript Basics</h1>
+    <p class="mb-1 fs-5">Muhammad Muzamil Qamar</p>
+    <p class="text-secondary">FA23-BCS-287 | BS Computer Science</p>
+    <a href="index.html" class="btn btn-info text-white mt-2">⬅ Back to Home</a>
+  </div>
+
+  <!-- Theory -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Objective / Theory</h4>
+        <p>
+          This lab introduces the fundamentals of JavaScript — variables, data types, operators, functions,
+          and event handling. You will learn how JavaScript enhances interactivity and allows dynamic
+          behavior in webpages.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 1 – Display a Message using JavaScript</h4>
+        <p>
+          Write a simple script to display a welcome message using <code>alert()</code> when the page loads.
+        </p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body onload="welcome()"&gt;
+&lt;h2&gt;Welcome Page&lt;/h2&gt;
+&lt;script&gt;
+function welcome() {
+  alert("Welcome to JavaScript Basics!");
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab6_task1_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 6 Task 1 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 2 – Simple Calculator</h4>
+        <p>Create a JavaScript function to perform basic arithmetic operations using user inputs.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h3&gt;Simple Calculator&lt;/h3&gt;
+Number 1: &lt;input id="num1" type="number"&gt;&lt;br&gt;&lt;br&gt;
+Number 2: &lt;input id="num2" type="number"&gt;&lt;br&gt;&lt;br&gt;
+&lt;button onclick="add()"&gt;Add&lt;/button&gt;
+&lt;p id="result"&gt;&lt;/p&gt;
+
+&lt;script&gt;
+function add() {
+  let a = parseFloat(document.getElementById('num1').value);
+  let b = parseFloat(document.getElementById('num2').value);
+  document.getElementById('result').innerHTML = "Sum = " + (a + b);
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab6_task2_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 6 Task 2 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Task 3 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Task 3 – Conditional and Loop Example</h4>
+        <p>Use JavaScript conditional statements and loops to print numbers 1–5 with a custom message.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h3&gt;Loop Example&lt;/h3&gt;
+&lt;p id="demo"&gt;&lt;/p&gt;
+&lt;script&gt;
+let output = "";
+for(let i=1; i&lt;=5; i++) {
+  if(i % 2 == 0) output += i + " is even&lt;br&gt;";
+  else output += i + " is odd&lt;br&gt;";
+}
+document.getElementById("demo").innerHTML = output;
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab6_task3_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 6 Task 3 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 1 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 1 – Interactive Button Event</h4>
+        <p>
+          Create a button that changes the background color of the webpage each time it’s clicked.
+        </p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;button onclick="changeColor()"&gt;Change Background&lt;/button&gt;
+&lt;script&gt;
+function changeColor() {
+  const colors = ["lightblue", "lightgreen", "lightpink", "lightyellow"];
+  document.body.style.backgroundColor = colors[Math.floor(Math.random()*colors.length)];
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab6_activity1_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 6 Activity 1 Output">
+      </div>
+    </div>
+  </div>
+
+  <!-- Activity 2 -->
+  <div class="container mb-5">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <h4 class="text-info mb-3">Activity 2 – Guess the Number Game</h4>
+        <p>
+          Create a simple number guessing game where the user tries to guess a number between 1 and 10.
+        </p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+&lt;h3&gt;Guess the Number&lt;/h3&gt;
+&lt;button onclick="playGame()"&gt;Start Game&lt;/button&gt;
+&lt;script&gt;
+function playGame() {
+  var random = Math.floor(Math.random() * 10) + 1;
+  var guess = prompt("Enter a number between 1 and 10:");
+  if (guess == random)
+    alert("🎉 Correct! You guessed the number " + random);
+  else
+    alert("❌ Wrong! The correct number was " + random);
+}
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <img src="images/lab6_activity2_output.jpg" class="img-fluid rounded shadow-sm" alt="Lab 6 Activity 2 Output">
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-4 text-secondary">
+    © 2025 Muhammad Muzamil Qamar 
+  </footer>
+</body>
+</html>
